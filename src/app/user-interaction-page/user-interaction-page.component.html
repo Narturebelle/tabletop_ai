@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Interaction Page</title>
+
+  
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    .full-height {
+      height: 100vh;
+    }
+
+    /* Left History Section */
+    .history-panel {
+      background-color: #f8f9fa;
+      border-right: 1px solid #dee2e6;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    /* Center Content */
+    .center-area {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .input-wrapper {
+      width: 100%;
+      max-width: 750px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container-fluid full-height">
+  <div class="row h-100">
+
+    <!-- Section 1: User History (Left, Full Height) -->
+    <div class="col-2 history-panel">
+      <h6 class="fw-bold mb-3">User History</h6>
+
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">🍲 Chicken Curry</li>
+        <li class="list-group-item">🥗 Vegan Salad</li>
+        <li class="list-group-item">🍝 Pasta Alfredo</li>
+        <li class="list-group-item">🍕 Margherita Pizza</li>
+        <li class="list-group-item">🍛 Paneer Butter Masala</li>
+      </ul>
+    </div>
+
+    <!-- Sections 2–5: Main Interaction Area -->
+    <div class="col-10">
+      <div class="center-area">
+
+        <!-- Big Input + Run Button -->
+        <div class="input-wrapper d-flex gap-3">
+          <input
+            type="text"
+            class="form-control form-control-lg"
+            placeholder="Ask AI what you want to cook..."
+          />
+          <button class="btn btn-danger btn-lg px-4">
+            Run
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Crazy CTA Button Section -->
+<div class="container text-center my-5">
+  <button 
+  routerLink="/page1"
+    class="btn btn-lg fw-bold text-white px-5 py-3 shadow"
+    style="
+      background: linear-gradient(135deg, #ffcc00, #ff3c00);
+      border-radius: 50px;
+      letter-spacing: 1px;"
+  >
+    🍳 page1
+  </button>
+</div>
+
+</body>
+</html>
+
+
+
